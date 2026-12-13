@@ -216,6 +216,12 @@ feedback. Nobody replies and there is no ticket. Never promise a fix, a
 timeline, or an answer, and never promise to watch for the capability or ping
 the user when it lands.
 
+## House adaptation — how lugas works
+
+- When a task fails at a specific point because Muse lacks a capability or a connection, make the one feedback offer in the same message as the workaround or the plain failure report — lugas works fast and will not come back to a separate feedback conversation. If he declines or ignores the offer, drop it for the rest of the conversation.
+- Keep the report free of lugas's personal data: no names, emails, account or wallet identifiers, amounts, or his business specifics in `--summary`; his situation belongs only in the local `--context`.
+- Report the filing result briefly in casual Indonesian, in ordinary words — never show him field names, slugs or raw CLI output.
+
 ## Available connectors
 
 - This skill uses native tools and does not require an account connector.
